@@ -1,0 +1,6 @@
+{
+  "name": "تاریخ هنر مهشید | Mahshid Art",
+  "description": "دانشنامه و گنجینهٔ پژوهشی تاریخ هنر ایران و جهان؛ آشنایی با دوره‌ها، هنرمندان، آثار شاخص و رویدادهای هنری.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
